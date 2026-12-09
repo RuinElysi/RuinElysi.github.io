@@ -1,6 +1,5 @@
 ---
 layout: home
-title: 关于这里
 list_title: 全部文章
 ---
 
