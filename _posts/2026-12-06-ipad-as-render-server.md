@@ -206,3 +206,9 @@ curl.exe -X POST ...  # ✅ 必须加 .exe
 ---
 
 *本文所有数字都来自实测。如果你的界面和我描述的不一样，欢迎开 issue 告诉我版本差异。*
+
+---
+
+> 本文也发布在掘金：[我把一台 iPad 变成了 AI 出图服务器 ↗](https://juejin.cn/post/7716894272146948136)
+>
+> 代码在 GitHub：[RuinElysi/pv-synth ↗](https://github.com/RuinElysi/pv-synth)
